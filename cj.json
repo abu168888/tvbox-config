@@ -31,6 +31,14 @@
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "playUrl": "",
       "categories": []
+    },
+    {
+      "key": "360资源",
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod",
+      "playUrl": "",
+      "categories": []
     }
   ]
 }
