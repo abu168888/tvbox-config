@@ -1,32 +1,24 @@
 {
   "sites": [
     {
-      "key": "蛋蛋资源",
-      "name": "蛋蛋资源",
-      "type": 1,
-      "api": "https://mdzyapi.com/api.php/provide/vod",
-      "playUrl": "",
-      "categories": []
-    },
-    {
-      "key": "红牛云",
-      "name": "红牛云",
+      "key": "红牛资源",
+      "name": "红牛资源",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "playUrl": "",
       "categories": []
     },
     {
-      "key": "草榴资源",
-      "name": "草榴资源",
+      "key": "酷看资源",
+      "name": "酷看资源",
       "type": 1,
       "api": "https://www.ckzy1.com/api.php/provide/vod",
       "playUrl": "",
       "categories": []
     },
     {
-      "key": "暴风资源",
-      "name": "暴风资源",
+      "key": "非凡资源",
+      "name": "非凡资源",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "playUrl": "",
@@ -37,6 +29,14 @@
       "name": "360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
+      "playUrl": "",
+      "categories": []
+    },
+    {
+      "key": "雷电资源",
+      "name": "雷电资源",
+      "type": 1,
+      "api": "https://lzizy5.com/api.php/provide/vod",
       "playUrl": "",
       "categories": []
     }
