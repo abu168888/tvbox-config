@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/spider.jar",
+  "spider": "./spider.jar",
   "wallpaper": "https://api.likehub.cc/img",
   "sites": [
     {
@@ -10,7 +10,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/douban.json"
+      "ext": "./lib/douban.json"
     },
     {
       "key": "YGP",
@@ -65,7 +65,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/easoso.json"
+      "ext": "./lib/easoso.json"
     },
     {
       "key": "LibVio",
@@ -75,7 +75,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/libvio.json"
+      "ext": "./lib/libvio.json"
     },
     {
       "key": "本地",
@@ -94,7 +94,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/bili.json"
+      "ext": "./lib/bili.json"
     },
     {
       "key": "bili_pgcs",
@@ -104,7 +104,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/bilipgcs.json"
+      "ext": "./lib/bilipgcs.json"
     },
     {
       "key": "Aid",
@@ -146,7 +146,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/xpath-xbtt.json"
+      "ext": "./lib/xpath-xbtt.json"
     },
     {
       "key": "drpy_2",
@@ -156,7 +156,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/xpath666.json"
+      "ext": "./lib/xpath666.json"
     }
   ]
 }

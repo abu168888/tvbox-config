@@ -1,0 +1,89 @@
+[
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/spider.jar",
+    "label": "spider",
+    "category": "spider",
+    "result": "dead",
+    "error": "HTTP 403: Forbidden",
+    "code": 403
+  },
+  {
+    "url": "https://api.likehub.cc/img",
+    "status": 200,
+    "elapsed": 0.21,
+    "label": "wallpaper",
+    "category": "wallpaper",
+    "result": "alive"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/douban.json",
+    "label": "📚豆瓣推荐",
+    "category": "site",
+    "result": "dead",
+    "error": "HTTP 404: Not Found",
+    "code": 404
+  },
+  {
+    "url": "http://127.0.0.1:9978/api/v1/vod",
+    "label": "👤玩偶｜4K/l",
+    "category": "site_ext",
+    "result": "dead",
+    "error": "[WinError 10061] 由于目标计算机积极拒绝，无法连接。"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/easoso.json",
+    "label": "🔍易搜烟",
+    "category": "site",
+    "result": "dead",
+    "error": "HTTP 404: Not Found",
+    "code": 404
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/libvio.json",
+    "label": "📺LibVio",
+    "category": "site",
+    "result": "dead",
+    "error": "HTTP 404: Not Found",
+    "code": 404
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/bili.json",
+    "label": "🅱️哔哩｜合集",
+    "category": "site",
+    "result": "dead",
+    "error": "HTTP 404: Not Found",
+    "code": 404
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/bilipgcs.json",
+    "label": "🅱️哔哩｜片单",
+    "category": "site",
+    "result": "dead",
+    "error": "HTTP 404: Not Found",
+    "code": 404
+  },
+  {
+    "url": "http://www.funletu.com",
+    "status": 200,
+    "elapsed": 0.08,
+    "label": "📺趣盘｜搜索",
+    "category": "site",
+    "result": "alive"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/xpath-xbtt.json",
+    "label": "🎬磁力｜搜索",
+    "category": "site",
+    "result": "dead",
+    "error": "HTTP 404: Not Found",
+    "code": 404
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/gh/abu168888/tvbox-config@main/lib/xpath666.json",
+    "label": "🎬6V｜磁力",
+    "category": "site",
+    "result": "dead",
+    "error": "HTTP 404: Not Found",
+    "code": 404
+  }
+]
