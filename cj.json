@@ -1,10 +1,19 @@
 {
+  "spider": "./spider.jar",
   "sites": [
+    {
+      "key": "奥斯卡",
+      "name": "奥斯卡",
+      "type": 1,
+      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "playUrl": "",
+      "categories": []
+    },
     {
       "key": "红牛资源",
       "name": "红牛资源",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "playUrl": "",
       "categories": []
     },
@@ -12,7 +21,7 @@
       "key": "酷看资源",
       "name": "酷看资源",
       "type": 1,
-      "api": "https://www.ckzy1.com/api.php/provide/vod",
+      "api": "https://www.ckzy1.com/api.php/provide/vod/",
       "playUrl": "",
       "categories": []
     },
@@ -37,6 +46,38 @@
       "name": "雷电资源",
       "type": 1,
       "api": "https://lzizy5.com/api.php/provide/vod",
+      "playUrl": "",
+      "categories": []
+    },
+    {
+      "key": "光速资源",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "playUrl": "",
+      "categories": []
+    },
+    {
+      "key": "无尽资源",
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "playUrl": "",
+      "categories": []
+    },
+    {
+      "key": "CK资源",
+      "name": "CK资源",
+      "type": 1,
+      "api": "https://www.ckzy.me/api.php/provide/vod/",
+      "playUrl": "",
+      "categories": []
+    },
+    {
+      "key": "闪电资源",
+      "name": "闪电资源",
+      "type": 1,
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
       "playUrl": "",
       "categories": []
     }
