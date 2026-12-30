@@ -1,45 +1,62 @@
-import json
 import urllib.request
+import json
+import sys
 import ssl
-import time
+import socket
 
-with open(r'C:\Users\Administrator\AppData\Roaming\winclaw\.openclaw\workspace\tvbox-config\config.json', 'r', encoding='utf-8') as f:
-    config = json.load(f)
+def check_source(api_url, name, timeout=8):
+    """Check if a source is alive by making a simple HTTP request"""
+    try:
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
+        req = urllib.request.Request(api_url, method='HEAD')
+        resp = urllib.request.urlopen(req, timeout=timeout, context=ctx)
+        return {'name': name, 'api': api_url, 'alive': True, 'status': resp.status, 'error': ''}
+    except urllib.error.HTTPError as e:
+        # For some APIs, even 403/404 might mean the server is alive
+        if e.code == 200:
+            return {'name': name, 'api': api_url, 'alive': True, 'status': e.code, 'error': ''}
+        return {'name': name, 'api': api_url, 'alive': False, 'status': e.code, 'error': str(e)}
+    except Exception as e:
+        return {'name': name, 'api': api_url, 'alive': False, 'status': 0, 'error': str(e)[:200]}
 
-sources = []
+# Fetch remote config
+url = 'https://raw.githubusercontent.com/abu168888/tvbox-config/main/config.json'
+try:
+    resp = urllib.request.urlopen(url, timeout=10)
+    config = json.loads(resp.read().decode('utf-8'))
+except Exception as e:
+    print(f'ERROR: Failed to fetch remote config: {e}')
+    sys.exit(1)
+
+type1_sources = []
 for site in config.get('sites', []):
     if site.get('type') == 1:
-        sources.append({
-            'key': site.get('key', ''),
+        type1_sources.append({
             'name': site.get('name', ''),
+            'key': site.get('key', ''),
             'api': site.get('api', '')
         })
 
-ssl_ctx = ssl.create_default_context()
-timeout = 8
+print(f'Total type=1 sources: {len(type1_sources)}')
+print('---')
+for s in type1_sources:
+    print(f"{s['name']}|{s['key']}|{s['api']}")
 
+# Check each source
+print('=== CHECKING ===')
 results = []
-for s in sources:
-    url = s['api']
-    start = time.time()
-    try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'})
-        resp = urllib.request.urlopen(req, timeout=timeout, context=ssl_ctx)
-        data = resp.read()
-        elapsed = round(time.time() - start, 2)
-        try:
-            jdata = json.loads(data)
-            code = jdata.get('code', 0)
-            msg = jdata.get('msg', '')
-        except:
-            code = 0
-            msg = 'parse_error'
-        results.append({'key': s['key'], 'name': s['name'], 'api': url, 'status': resp.status, 'elapsed': elapsed, 'code': code, 'msg': str(msg)[:200], 'alive': True})
-    except Exception as e:
-        elapsed = round(time.time() - start, 2)
-        results.append({'key': s['key'], 'name': s['name'], 'api': url, 'status': 0, 'elapsed': elapsed, 'code': -1, 'msg': str(e)[:300], 'alive': False})
+for s in type1_sources:
+    r = check_source(s['api'], s['name'])
+    results.append(r)
+    status = 'ALIVE' if r['alive'] else 'DEAD'
+    err_msg = r['error'][:50] if r['error'] else ''
+    print(f"{status} | {r['name']} | {r['api']} | {err_msg}")
 
-with open(r'C:\Users\Administrator\AppData\Roaming\winclaw\.openclaw\workspace\tvbox-config\health_check_results.json', 'w', encoding='utf-8') as f:
-    json.dump(results, f, ensure_ascii=False, indent=2)
-
+# Save results as JSON
+alive = [r for r in results if r['alive']]
+dead = [r for r in results if not r['alive']]
+print(f'\n=== SUMMARY ===')
+print(f'Alive: {len(alive)}, Dead: {len(dead)}')
 print(json.dumps(results, ensure_ascii=False, indent=2))

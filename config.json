@@ -178,15 +178,7 @@
       "key": "酷看资源",
       "name": "酷看资源",
       "type": 1,
-      "api": "https://www.ckzy1.com/api.php/provide/vod/",
-      "playUrl": "",
-      "categories": []
-    },
-    {
-      "key": "金鹰资源",
-      "name": "金鹰资源",
-      "type": 1,
-      "api": "https://jinyingzy.com/api.php/provide/vod/",
+      "api": "https://www.8kys.com/api.php/provide/vod/",
       "playUrl": "",
       "categories": []
     },
@@ -195,14 +187,6 @@
       "name": "360资源",
       "type": 1,
       "api": "https://www.360zy.com/api.php/provide/vod/",
-      "playUrl": "",
-      "categories": []
-    },
-    {
-      "key": "雷电资源",
-      "name": "雷电资源",
-      "type": 1,
-      "api": "https://lzizy5.com/api.php/provide/vod",
       "playUrl": "",
       "categories": []
     },
@@ -226,15 +210,7 @@
       "key": "CK资源",
       "name": "CK资源",
       "type": 1,
-      "api": "https://www.ckzy.me/api.php/provide/vod/",
-      "playUrl": "",
-      "categories": []
-    },
-    {
-      "key": "闪电资源",
-      "name": "闪电资源",
-      "type": 1,
-      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "api": "https://cj.18tv.me/api.php/provide/vod/",
       "playUrl": "",
       "categories": []
     }
